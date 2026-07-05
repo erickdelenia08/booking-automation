@@ -1,0 +1,49 @@
+import axios from 'axios';
+import * as cheerio from 'cheerio';
+import qs from 'qs';
+
+// URL target war lu
+const DATE_DEPART = '2027-07-17';
+const TARGET_URL = `https://bromotenggersemeru.id/booking/site/semeru?date_depart=${DATE_DEPART}`;
+
+// AMBIL DARI BROWSER LU SEBELUM WAR (Biasanya awet berjam-jam selama gak logout)
+const COOKIE_AKUN = 'ci_session=s5otl8oo0n01bkrl2q36thfiv81vq2ft'; 
+
+const session = axios.create({
+  headers: {
+    'Cookie': COOKIE_AKUN,
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+    'X-Requested-With': 'XMLHttpRequest',
+    'Origin': 'https://bromotenggersemeru.id',
+    'Referer': TARGET_URL
+  }
+});
+
+async function eksekusiFormBooking() {
+  try {
+    console.log("⏳ Menarik data dari halaman Form Booking...");
+    
+    // 1. Ambil halaman form booking (server mengizinkan karena di browser lu udah klik setuju)
+    const resHalaman = await session.get(TARGET_URL);
+    
+    // 2. Scrape Kunci Rahasia
+    const $ = cheerio.load(resHalaman.data);
+    const rawJson = $('.cnt-page').text();
+    
+    if (!rawJson) {
+      throw new Error("Gagal ambil data! Lu belum klik 'Setuju' di T&C browser, atau cookie salah/mati.");
+    }
+    
+    const pageData = JSON.parse(rawJson);
+    const secret = pageData.booking.secret;
+    const formHash = pageData.booking.form_hash;
+    
+    console.log(`🔑 Key Didapat -> Secret: ${secret} | FormHash: ${formHash}`);
+
+  } catch (error) {
+    console.error("💥 Bot Error:", error.message);
+  }
+}
+
+// Jalankan bot
+eksekusiFormBooking();

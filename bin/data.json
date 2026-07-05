@@ -1,0 +1,29 @@
+[
+    {
+        "account_id": "akun_haye",
+        "cookie": "p7qsg99caq7iddab0tcmfnq5ca6jai3q",
+        "secret": "i4/nZmP0bZxv2y+Jgfwu1aCHnFTyX1wiJQD1kJAnvh12L+kIG1v9jruWNv+mPSaqcwvJClYqNeqokmQ08ICXvG1xwDFTYRRQmMmWsCl6qQC1t4k4GKY=",
+        "form_hash": "qN54QaEWqEXk/Uo1Wite2xGmAs/TvdEQeKG3fBJRRTV9RCQspUxwWfPPwu85FhQV6+9wAlhC9uYBH9qrrO7G7PtC8O3IWyBFy8966mZ5p1q2Ii7EJ3sGj5bKeI62WYurkqEU",
+        "date_depart": "2026-08-01",
+        "date_arrival": "2026-08-02",
+        "dataPath": "../data/geri.json"
+    },
+    {
+        "account_id": "erickdelenia00",
+        "cookie": "puk3im30jvudr4ftfrp5461849pehlh1",
+        "secret": "bdPA2DOYse27DRtvyl/my0jDeWrTfAND0rdGGuNuSnd+Kh6ZPCNJgQAw2D6P//AufMnZGfmaxALw66GPl5iCXt5ve2vfDHGwZDJ07WBiElhakgLLpKM=",
+        "form_hash": "HRaYIQiFvR8+XjxylMqJwaIDlAJdCB+hFEIY6ThOEMUHLu2J1+qQKo0HK+RyXSUuwVVPwUjnZBv8KvYFOHtejK+9Sqtemssz+/NhjYI3JHyB9F1yL06+E633KuEhzi2M5/Ni",
+        "date_depart": "2026-08-01",
+        "date_arrival": "2026-08-02",
+        "dataPath": "../data/obilia.json"
+    },
+    {
+        "account_id": "akun_facebook",
+        "cookie": "ufaagsnr0elpaj14t1r9s0ul9hrls86r",
+        "secret": "/y/Qz/hspUBPV6jw4P4KqxMwX4nOsq+rKZygJYuSSixgrijdWg6T/0gnk2fBUP+bpIKTQ6QSuelV8axpZLoOe2wXE9VHJPwfDHsDBGxoHSYJ1537kfg=",
+        "form_hash": "qNzao6qPRMTmp0SC9h9RV7Wl2V8ktv602u9SBSYOv4vMCE2/0+QeWVJOstuyXLZMlGMnLfBarS9Wr2od4ysCC6XqFyjqNRJ8GzvNYlZ45WyK1q4mUTPRs/Zw+4jT6kyJpS8N",
+        "date_depart": "2026-08-01",
+        "date_arrival": "2026-08-02",
+        "dataPath": "../data/lil-abid.json"
+    }
+]

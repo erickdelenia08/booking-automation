@@ -1,0 +1,12 @@
+[
+  {
+    "id": "example-account-1",
+    "cookie": "ci_session=...",
+    "lastUsed": "2026-06-30T00:00:00.000Z",
+    "memberData": {
+      "name": "Example User",
+      "quota": 0
+    }
+  }
+]
+
